@@ -1,6 +1,6 @@
 import React, { type JSX, useCallback, useState } from 'react';
 import Stepper, { Item, type StepperTypes } from 'devextreme-react/stepper';
-import 'devextreme/dist/css/dx.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 
 export default function App(): JSX.Element {
   function renderStarTemplate(data: StepperTypes.Item): JSX.Element {
