@@ -20,7 +20,7 @@
 <script setup lang="ts">
 import { reactive } from 'vue';
 import { DxStepper, DxItem, type DxStepperTypes } from 'devextreme-vue/stepper';
-import 'devextreme/dist/css/dx.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 
 const items: DxStepperTypes.Item[] = reactive([
   { label: 'Personal Details', template: 'star' },
