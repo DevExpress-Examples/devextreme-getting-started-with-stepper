@@ -1,13 +1,12 @@
-import { Component, ChangeDetectionStrategy } from '@angular/core';
-import { DxStepperTypes } from 'devextreme-angular/ui/stepper';
-
+import { Component } from '@angular/core';
 import { DxStepperModule } from 'devextreme-angular';
+import type { DxStepperTypes } from 'devextreme-angular/ui/stepper';
+
 
 @Component({
     selector: 'app-root',
     imports: [DxStepperModule],
     templateUrl: './app.component.html',
-    changeDetection: ChangeDetectionStrategy.Eager,
     styleUrls: ['./app.component.scss'],
 })
 export class AppComponent {
